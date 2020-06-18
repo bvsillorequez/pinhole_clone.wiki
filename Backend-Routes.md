@@ -27,8 +27,8 @@
 * `DELETE /api/comment/:user_id/:postid` - delete a post, only the user who edited the comment can delete
 
 ### `likes`
-* `POST /api/posts/:chirp_id/likes` -like a post
-* `DELETE /api/posts/:chirp_id/likes` - unlike a post
+* `POST /api/posts/:user_id/likes` -like a post
+* `DELETE /api/posts/:user_id/likes` - unlike a post
 
 ### `follows`
 * `POST /api/:followers_id/:followed_users_id/follows` -follow a user
