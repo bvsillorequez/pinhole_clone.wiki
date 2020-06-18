@@ -32,7 +32,9 @@ Pinhole, in reference to the pinhole camera, is a social media application for u
       * Show users page with photos they uploadd, galleries, about
       * Show their location and information about followers and following
 
+## 7. Production Readme (07/06/2020, 1 day)
+
 # Bonus:
-## 7. Tags
-## 8. Discover
-## 9. Notifications
+## 8. Tags
+## 9. Discover
+## 10. Notifications
