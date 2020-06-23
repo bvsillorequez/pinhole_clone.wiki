@@ -1,6 +1,6 @@
 Pinhole, in reference to the pinhole camera, is a social media application for users to share photos, comment, and like.  It also allows for users to license their images.  This is a digital portfolio for photographers to showcase their work.
 
-## 1. Hosting on Heroku (06/22/2020)
+## 1. Hosting on Heroku (06/22/2020, 0.5 days)
 
 ## 2. New account creation, login, and guest/demo login (06/23/2020, 3 days)
 
@@ -32,9 +32,9 @@ Pinhole, in reference to the pinhole camera, is a social media application for u
       * Show users page with photos they uploadd, galleries, about
       * Show their location and information about followers and following
 
-## 7. Production Readme (07/06/2020, 1 day)
+## 7. Production Readme (07/06/2020, 0.5 days)
 
 # Bonus:
 ## 8. Tags
 ## 9. Discover
-## 10. Notifications
+## 10. Search
