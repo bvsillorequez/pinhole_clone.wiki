@@ -6,19 +6,19 @@ entities: {
       id: 101,
       username: 'Chris',
       email: chris@aa.com,
-      profile photo: http://url.com
+      profilePhoto: http://url.com
       }
     102: {
       id: 102,
       username: 'Maggie',
       email: maggie@aa.com,
-      profile photo: http://url.com
+      profilePhoto: http://url.com
       }
     103: {
       id: 103,
       username: 'Sharon',
       email: Sharon@aa.com
-      profile photo: http://url.com
+      profilePhoto: http://url.com
       }
   },
   posts: {
@@ -76,10 +76,10 @@ entities: {
 },
 ui: {
     loading: true/false,
-    modal: cancel upload,
+    modal: true/false,
   },
   errors: {
-    session_errors: ["Incorrect username or password"], ["Username has already been taken"], ["Password is too short (minimum is 6 characters)"]
+    session: ["Incorrect username or password", "Username has already been taken", "Password is too short (minimum is 6 characters)"]
     post: ["Title can't be blank"],
   },
   session: { currentUserId: 103 }
