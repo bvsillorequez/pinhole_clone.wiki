@@ -48,7 +48,7 @@
 | `created_at`  	        |  datetime 	        |  not null 	        |
 | `updated_at`  	        |  datetime 	        |  not null 	        |
 * indexed on `[:followers_id, :followed_user_id], unique: true`
-* `followers_user_id` and `followers_id` from `users` table
+* `:followers_user_id` and `:followers_id` from `users` table
 
 
 # **`Likes`**
