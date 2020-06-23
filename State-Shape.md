@@ -6,16 +6,19 @@ entities: {
       id: 101,
       username: 'Chris',
       email: chris@aa.com,
+      profile photo: http://url.com
       }
     102: {
       id: 102,
       username: 'Maggie',
       email: maggie@aa.com,
+      profile photo: http://url.com
       }
     103: {
       id: 103,
       username: 'Sharon',
       email: Sharon@aa.com
+      profile photo: http://url.com
       }
   },
   posts: {
@@ -49,7 +52,7 @@ entities: {
  follows: {
     1: {
     	id: 1,
-      followersId: 101, 102,
+      followersId: [101, 102],
       followedUserId: 103,
     },
      2: {
@@ -62,24 +65,22 @@ entities: {
   likes: {
     1: {
     	id: 1,
-      userId: 103, 102
+      userId: [103, 102],
       postId: 2,
     },
     2: {
     	id: 2,
-      userId: 101, 103,
+      userId: [101, 103],
       postId: 1
     },
 },
 ui: {
-    loading: true/false
-    like: true/false
-    follows: true/false
+    loading: true/false,
+    modal: cancel upload,
   },
   errors: {
-    login: ["Incorrect username/password combination"],
-    postTitle: ["Title can't be blank"],
-    commentBody: ["Comment can't be blank"],
+    session_errors: ["Incorrect username or password"], ["Username has already been taken"], ["Password is too short (minimum is 6 characters)"]
+    post: ["Title can't be blank"],
   },
   session: { currentUserId: 103 }
 }
