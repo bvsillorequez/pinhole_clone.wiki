@@ -23,12 +23,12 @@
 * `GET /api/comment/:postid` - show the comment
 * `POST /api/comments/` - create a comment, only can create a comment with logged in
 * `PATCH /api/comments/` - edit a comment, only the user who created the comment can edit
-* `DELETE /api/comments/` - delete a post, only the user who edited the comment can delete
+* `DELETE /api/comments/:id` - delete a post, only the user who edited the comment can delete
 
 ### `likes`
 * `POST /api/likes` -like a post
-* `DELETE /api/likes` - unlike a post
+* `DELETE /api/likes/:id` - unlike a post
 
 ### `follows`
 * `POST /api/follows` -follow a user
-* `DELETE /api/follows` - unfollow a user
+* `DELETE /api/follows/:id` - unfollow a user
