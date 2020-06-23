@@ -22,7 +22,7 @@
 | `created_at`  	        |  datetime 	        |  not null 	        |
 | `updated_at`  	        |  datetime 	        |  not null 	        |
 * indexed on `:user_id`
-* :user_id from users table
+* `:user_id` from `users` table
 
 # **`comments`**
 | **column name**	|   **data type**	|   **details**	|   
@@ -37,7 +37,7 @@
 * indexed on `:parent_comment_id`
 * indexed on `:post_id`
 * indexed on `:user_id`
-* :post_id from posts table, :user_id from users table
+* `:post_id` from `posts` table, `:user_id` from `users` table
 
 # **`follows`**
 | **column name**	|   **data type**	|   **details**	|   
@@ -48,6 +48,7 @@
 | `created_at`  	        |  datetime 	        |  not null 	        |
 | `updated_at`  	        |  datetime 	        |  not null 	        |
 * indexed on `[:followers_id, :followed_user_id], unique: true`
+* `followers_user_id` and `followers_id` from `users` table
 
 
 # **`Likes`**
@@ -58,6 +59,8 @@
 | `post_id`  	        |  integer   	        |  not null, indexed, unique, foreign key	        |
 | `created_at`  	        |  datetime 	        |  not null 	        |
 | `updated_at`  	        |  datetime 	        |  not null 	        |
-* indexed on `user_id, unique`
-* indexed on `post_id, unique`
+* indexed on `:user_id, unique: true`
+* indexed on `:post_id, unique: true`
 * indexed on `[:post_id, :user_id], unique: true`
+* `post_id` from `posts` table
+* `user_id` from `users` table
