@@ -2,32 +2,23 @@
 * `Root`
   * `App`
      * `NavBar`
-        * Discover - Drop down
-        * Licensing - Drop down
-        * Memberships
-        * Quests
-        * Creator Stories
-        * Blog
-     * `Body` 
+     * (Body) 
 # Subcomponents
 * `/`
-  *   Front Page
+  *   `FrontPage`
 * `/home`
-  *   Home Feed
+  *   `HomeFeed`
 * `/login`
-  *   Session Form
+  *   `SessionForm`
 * `/signup`
-  *   Create Form
+  *   `CreateForm`
 * `/search`
-  *   Search Bar with a query string in the URL bar
-
-* `/user`
+  *   Search Bar searches post and/or user
+* `/users/:userId`
   *   Profile Page
-* `/messenger`
-  *   Chat feature 
-* `/notifications`
-  *   Notifications -drop down
-* `/upload`
+* `/post/:postId`
+  *   Picture posts
+* `/upload/photos`
   *   Upload photos
 
 
