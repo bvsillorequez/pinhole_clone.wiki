@@ -52,7 +52,7 @@ entities: {
  follows: {
     1: {
     	id: 1,
-      followersId: [101, 102],
+      followersId: 101,
       followedUserId: 103,
     },
      2: {
@@ -65,12 +65,12 @@ entities: {
   likes: {
     1: {
     	id: 1,
-      userId: [103, 102],
+      userId: 103,
       postId: 2,
     },
     2: {
     	id: 2,
-      userId: [101, 103],
+      userId: 101,
       postId: 1
     },
 },
