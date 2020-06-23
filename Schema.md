@@ -59,8 +59,6 @@
 | `post_id`  	        |  integer   	        |  not null, indexed, unique, foreign key	        |
 | `created_at`  	        |  datetime 	        |  not null 	        |
 | `updated_at`  	        |  datetime 	        |  not null 	        |
-* indexed on `:user_id, unique: true`
-* indexed on `:post_id, unique: true`
 * indexed on `[:post_id, :user_id], unique: true`
 * `post_id` from `posts` table
 * `user_id` from `users` table
