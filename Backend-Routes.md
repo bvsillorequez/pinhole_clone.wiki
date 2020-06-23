@@ -1,11 +1,11 @@
 # Backend Routes
 
 ## HTML
-* `GET /` `StaticPagesController#root` - root HTML page with `<main id='root'></main>`
+* `GET /` `StaticPagesController#root` - main HTML
  
 ## API Endpoints
 ### `users`
-* `GET /api/users` - returns the users information
+* `GET /api/users/:usersId` - show users information
 * `POST /api/users` - sign up page
 
 ### `session`
@@ -20,16 +20,15 @@
 * `DELETE /api/posts/:id` - delete a post
 
 ### `comments`
-* `GET /api/comment` - get comment
 * `GET /api/comment/:postid` - show the comment
-* `POST /api/comment/:user_id/` - create a comment, only can create a comment with logged in
-* `PATCH /api/comment/:user_id/:postid` - edit a comment, only the user who created the comment can edit
-* `DELETE /api/comment/:user_id/:postid` - delete a post, only the user who edited the comment can delete
+* `POST /api/comments/` - create a comment, only can create a comment with logged in
+* `PATCH /api/comments/` - edit a comment, only the user who created the comment can edit
+* `DELETE /api/comments/` - delete a post, only the user who edited the comment can delete
 
 ### `likes`
-* `POST /api/posts/:user_id/likes` -like a post
-* `DELETE /api/posts/:user_id/likes` - unlike a post
+* `POST /api/likes` -like a post
+* `DELETE /api/likes` - unlike a post
 
 ### `follows`
-* `POST /api/:followers_id/:followed_users_id/follows` -follow a user
-* `DELETE /api/:followers_id/:followed_users_id/follows` - unfollow a user
+* `POST /api/follows` -follow a user
+* `DELETE /api/follows` - unfollow a user
